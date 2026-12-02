@@ -37,6 +37,8 @@
   "scripts": {
     "test": "vitest run",
     "lint": "eslint",
+    "slip:verify": "node scripts/verify-mix-slip.js",
+    "slip:board": "node scripts/build-slip-board.js",
     "prepublishOnly": "rm -rf dist && rollup -c"
   },
   "engines": {

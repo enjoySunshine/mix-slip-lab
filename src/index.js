@@ -19,3 +19,21 @@ export {default as interpolateHcl, hclLong as interpolateHclLong} from "./hcl.js
 export {default as interpolateCubehelix, cubehelixLong as interpolateCubehelixLong} from "./cubehelix.js";
 export {default as piecewise} from "./piecewise.js";
 export {default as quantize} from "./quantize.js";
+export {
+  SLIP_TIMES,
+  LABEL_SUFFIX,
+  DEPARTURE_SLIP,
+  FINALE_SLIP,
+  CANONICAL_SLIPS,
+  LABEL_NUMBERS,
+  formatSideLabel,
+  parseLabelNumber,
+  snapshotSlip,
+  cloneSlip,
+  createSlipInterpolator,
+  interpolateSlip,
+  buildSlips,
+  pushSlips,
+  slipLedger,
+  adjacentDiffs
+} from "./mixSlip.js";
